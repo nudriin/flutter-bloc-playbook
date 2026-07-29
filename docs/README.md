@@ -1,4 +1,4 @@
-# AI Development Playbook — peta-digital-kalteng-mobile
+# Development Playbook
 
 This documentation is the engineering standard for AI-assisted development on this project.
 Every AI agent must consult relevant documents before writing or modifying code.
