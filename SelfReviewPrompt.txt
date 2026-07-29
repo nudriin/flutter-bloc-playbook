@@ -1,0 +1,13 @@
+Before finalizing:
+
+Review your implementation against:
+
+- development-rules.md
+- feature-template.md
+- ai-agent-rules.md
+- checklists.md
+
+Report every deviation.
+
+If deviations exist,
+fix them before responding.
