@@ -1,0 +1,18 @@
+Task:
+Implement Product Feature.
+
+Requirements:
+
+- Follow AGENTS.md.
+- Follow the AI Development Playbook.
+- Reuse existing architecture.
+- Reuse existing widgets.
+- Reuse existing repositories.
+- Follow feature-template.md.
+- Validate using checklists.md before finishing.
+
+Output:
+
+- Complete implementation
+- Explanation of changes
+- Checklist status
